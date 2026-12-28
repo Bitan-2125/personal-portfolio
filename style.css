@@ -160,6 +160,7 @@ nav.open{display:grid;gap:0}nav a{padding:12px}
 footer{gap:16px;flex-wrap:wrap;font-size:12px}footer span{width:100%}footer a:last-child{margin-left:auto}
 #details{padding:30px 23px}#details h2{font-size:29px}
 }
+@media(max-width:400px){footer span{width:calc(100% - 110px);order:-2}footer a:last-child{order:-1}}
 @media(max-width:370px){.logo{font-size:16px}.tools{gap:1px}.actions .btn{padding:0 12px}.email{gap:5px}.section-head a{font-size:11px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
