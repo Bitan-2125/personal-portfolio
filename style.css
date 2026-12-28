@@ -89,6 +89,7 @@ h3{font-size:24px;font-weight:760;letter-spacing:-1px;line-height:1.25}
 .skills .tags span{font-size:14px;padding:7px 12px}
 #contact{padding:76px 0;background:var(--tint)}
 #contact p{margin:14px 0}
+#contact .btn{margin-top:28px}
 .email{gap:16px;position:relative}
 .email a{font-size:clamp(20px,2.25vw,32px);font-weight:700;color:var(--accent);letter-spacing:-.9px;gap:10px}
 .email button{border:1px solid var(--grid);font-size:14px}
